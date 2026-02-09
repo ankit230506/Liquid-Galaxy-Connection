@@ -12,6 +12,7 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.2
   shared_preferences: ^2.2.2
+  dartssh2: ^2.13.0
 #  TODO 1: Add 'dartssh2' package from https://pub.dev/packages/dartssh2.
 
 dev_dependencies:
